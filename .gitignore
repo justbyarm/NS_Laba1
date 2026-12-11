@@ -1,0 +1,10 @@
+build/
+cmake-build-*/
+.idea/
+*.exe
+.DS_Store
+__pycache__/
+*.pyc
+avl_lab
+avl_tests
+*.dSYM/
